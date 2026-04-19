@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnimeVerse</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <svg id="texture" xmlns="http://www.w3.org/2000/svg">
+        <filter id="grainy">
+            <feTurbulence type="fractalNoise" baseFrequency="0.80" numOctaves="4" stitchTiles="stitch"/>
+            <feColorMatrix type="saturate" values="0"/>
+        </filter>
+        <rect width="100%" height="100%" filter="url(#grainy)"/>
+    </svg>
+    <div class="bg-container">
+        <img src="Images/char.png" alt="Background Character" class="bg-character">
+    </div>
+
+    <header class="layout-grid">
+        <nav class="navbar">
+            <div class="logo"><img src="Images/logo.svg" alt="Logo"></div>
+            <ul class="nav-links">
+                <li><a href="#" class="nodecor">HOME</a></li>
+                <li><a href="#" class="nodecor">ABOUT</a></li>
+                <li><a href="#" class="nodecor">WATCH</a></li>
+                <li><a href="#" class="nodecor">TOP</a></li>
+                <li><a href="#" class="nodecor">COMMUNITY</a></li>
+            </ul>
+            <div class="nav-right">
+                <span class="login"><a href="#" class="nodecor">LOG IN</a></span>
+            </div>
+        </nav>
+
+        <main class="hero">
+            <div class="character">
+                <img src="Images/char.png" alt="Chihiro">
+            </div>
+            <div class="content">
+                <h1>EXPLORE <span class="coral">ANIME</span><br>WORLDS <span class="coral">TODAY</span></h1>
+                <p>
+                    Discover AnimeVerse, your gateway to the world of anime. Explore our extensive collection of anime series and movies, create personalized watchlists, and connect with a vibrant community. Start your anime adventure today!
+                    <a href="#" class="nodecor"><span class="coral">Learn more...</span></a>
+                </p>
+                <button class="watch-btn">Watch Now</button>
+            </div>
+        </main>
+
+        <aside class="sidebar">
+            <div class="line"></div>
+            <div class="socials">
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+            </div>
+            <div class="bottom-line"></div>
+        </aside>
+    </header>
+</body>
+</html>
